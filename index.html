@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sayak Bose | Machine Learning Engineer &amp; Deep Learning Enthusiast</title>
+<meta name="description" content="Portfolio of Sayak Bose, a Machine Learning and Deep Learning enthusiast building intelligent systems with Python, PyTorch, TensorFlow and Scikit-learn.">
+<meta property="og:title" content="Sayak Bose | Machine Learning Engineer">
+<meta property="og:description" content="Machine learning and deep learning projects in Python, PyTorch and Scikit-learn.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#030b07">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Outfit:wght@300;400;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo">Sayak<span>.</span>Bose</a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#journey">Journey</a><a href="#github">GitHub</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="chip"><span class="dot"></span>Currently exploring: Deep Learning and Neural Networks</p>
+      <h1>HEY, I'M <span class="steel">SAYAK BOSE</span></h1>
+      <h2 aria-label="Machine Learning Engineer and Deep Learning Enthusiast">I am a <span class="script" id="role" aria-hidden="true">Machine Learning Engineer</span></h2>
+      <p class="lead">Exploring the intelligence behind machines through algorithms, neural networks, and deep learning.</p>
+      <div class="btns">
+        <a class="btn primary" href="#projects">Explore My Projects</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/sayak-bose-7670113a1/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/sayakbose26-cpu" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <svg class="art" viewBox="0 0 400 400" role="img" aria-label="Illustration of a neural network shaped like a brain">
+      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#39ff88"/><stop offset="1" stop-color="#b8ffd6"/></linearGradient>
+      <radialGradient id="r"><stop offset="0" stop-color="#0fae63" stop-opacity=".55"/><stop offset="1" stop-color="#0fae63" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="200" cy="200" r="190" fill="url(#r)"/>
+      <circle class="spin" cx="200" cy="200" r="160" fill="none" stroke="url(#g)" stroke-width="1.5" stroke-dasharray="4 10"/>
+      <g stroke="url(#g)" stroke-width="1" opacity=".6" id="art-lines"></g>
+      <g id="art-nodes"></g>
+    </svg>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap">
+    <h2 class="title reveal">About me</h2>
+    <div class="about reveal">
+      <p>I'm a passionate Machine Learning enthusiast interested in Artificial Intelligence, Neural Networks, Deep Learning, and intelligent applications. I enjoy experimenting with algorithms, training models, analyzing datasets, and turning ideas into practical ML solutions.</p>
+      <p>I like building practical projects and continuously improving my understanding of how intelligent systems learn.</p>
+      <ul class="tags">
+        <li>Machine Learning algorithms</li><li>Supervised &amp; Unsupervised Learning</li><li>Artificial Intelligence</li>
+        <li>Neural Networks</li><li>Deep Learning</li><li>Data analysis &amp; model development</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="skills">
+  <div class="wrap">
+    <h2 class="title reveal">Technical skills</h2>
+    <div class="grid skills" id="skillGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="projects">
+  <div class="wrap">
+    <h2 class="title reveal">Featured machine learning & deep learning projects</h2>
+    <div class="grid projects" id="projectGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="team">
+  <div class="wrap">
+    <h2 class="title reveal">Team project</h2>
+    <article class="glass team reveal">
+      <div class="team-art" id="leafArt"></div>
+      <div class="team-body">
+        <h3>PHYTO AI: Plant Leaf Disease Detection</h3>
+        <p>A group project built with my college friends to detect plant diseases from leaf images.</p>
+        <p class="role"><strong>My contribution:</strong> the machine learning part.</p>
+        <ul class="tags"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>OpenCV</li><li>MySQL</li></ul>
+        <a class="btn primary" href="https://github.com/sayakbose26-cpu/Plantleafdisease_detection-PHYTO-AI-" target="_blank" rel="noopener">View PHYTO AI on GitHub</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sec" id="journey">
+  <div class="wrap">
+    <h2 class="title reveal">Machine learning journey</h2>
+    <p class="sub reveal">Still learning, still experimenting. The last step is ongoing.</p>
+    <ol class="timeline" id="timeline"></ol>
+  </div>
+</section>
+
+<section class="sec" id="ai">
+  <div class="wrap">
+    <h2 class="title reveal">Exploring the Intelligence Behind Machines.</h2>
+    <p class="sub reveal">From traditional machine learning algorithms to neural networks and deep learning, I am exploring how machines learn patterns and make predictions.</p>
+    <div class="glass viz reveal">
+      <canvas id="net" aria-label="Interactive neural network visualization. Move the pointer or tap to send signals." role="img"></canvas>
+      <p class="hint">Move your pointer over the network or tap it to fire signals.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="github">
+  <div class="wrap">
+    <h2 class="title reveal">GitHub</h2>
+    <div class="glass gh reveal">
+      <h3>See the code behind the projects</h3>
+      <p>Training scripts, experiments and new work, all in one place on my profile.</p>
+      <a class="btn primary" href="https://github.com/sayakbose26-cpu" target="_blank" rel="noopener">Visit my GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2 class="title reveal">Let's connect</h2>
+      <p class="sub reveal">Open to conversations about machine learning, deep learning and collaboration.</p>
+      <ul class="social reveal">
+        <li><a href="mailto:sayakbose26@gmail.com"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>sayakbose26@gmail.com</a></li>
+        <li><a href="https://github.com/sayakbose26-cpu" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-1-2.6c3.1-.3 6.4-1.5 6.4-7a5.4 5.4 0 0 0-1.5-3.8 5 5 0 0 0-.1-3.7s-1.2-.4-3.9 1.4a13.4 13.4 0 0 0-7 0C6.2 2.7 5 3.1 5 3.1a5 5 0 0 0-.1 3.7 5.4 5.4 0 0 0-1.5 3.8c0 5.5 3.3 6.7 6.4 7a3.4 3.4 0 0 0-1 2.6V22"/></svg>GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/sayak-bose-7670113a1/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z"/></svg>LinkedIn</a></li>
+      </ul>
+    </div>
+    <form class="glass form reveal" id="form" novalidate>
+      <label for="name">Name</label><input id="name" name="name" autocomplete="name" required>
+      <label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required>
+      <label for="msg">Message</label><textarea id="msg" name="msg" rows="5" required></textarea>
+      <button class="btn primary" type="submit">Open in email app</button>
+      <p class="small" id="status" role="status">This form opens your email app with the message filled in.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Designed &amp; Built by Sayak Bose</p>
+    <nav aria-label="Footer"><a href="#about">About</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Social"><a href="https://github.com/sayakbose26-cpu" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sayak-bose-7670113a1/" target="_blank" rel="noopener">LinkedIn</a></nav>
+    <p class="small">&copy; <span id="year"></span> Sayak Bose</p>
+  </div>
+</footer>
+<svg class="bot" viewBox="0 0 120 150" role="button" tabindex="0" aria-label="Robot. Click him and he jumps.">
+  <path d="M60 30V14" stroke="#dfe9f5" stroke-width="4"/><circle cx="60" cy="11" r="7" fill="#ffb547"/>
+  <rect x="24" y="28" width="72" height="52" rx="24" fill="#dfe9f5"/>
+  <rect x="33" y="40" width="54" height="28" rx="14" fill="#101a33"/>
+  <circle cx="48" cy="54" r="6" fill="#4fd8ff"/><circle cx="72" cy="54" r="6" fill="#4fd8ff"/>
+  <rect x="34" y="84" width="52" height="40" rx="18" fill="#dfe9f5"/>
+  <path d="M48 96l12 8 12-8M48 112l12-8 12 8" stroke="#3b6fd8" stroke-width="2" fill="none"/>
+  <g fill="#3b6fd8"><circle cx="48" cy="96" r="4"/><circle cx="72" cy="96" r="4"/><circle cx="60" cy="104" r="4"/><circle cx="48" cy="112" r="4"/><circle cx="72" cy="112" r="4"/></g>
+  <path d="M33 92q-18 6-14 26M87 92q20-2 20-24" stroke="#dfe9f5" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <path d="M48 126v14M72 126v14" stroke="#dfe9f5" stroke-width="10" stroke-linecap="round"/>
+</svg>
+<script src="script.js"></script>
+</body>
+</html>

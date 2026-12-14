@@ -5,18 +5,21 @@ A futuristic, doomsday-inspired personal portfolio showcasing my journey, skills
 Built using **HTML, CSS, and JavaScript** with assistance from AI agents.
 
 ### Live Demo
-[View Portfolio](YOUR-VERCEL-LINK)
+
+[View Portfolio](https://my-portfolio3000-sand.vercel.app/)
 
 ### Tech Stack
+
 - HTML5
 - CSS3
 - JavaScript
 - AI Agents
 
 ### Developer
+
 **Sayak Bose**
 
-[GitHub](https://github.com/YOUR-USERNAME) | [LinkedIn](YOUR-LINKEDIN-URL)
+[GitHub](https://github.com/sayakbose26-cpu) | [LinkedIn](https://www.linkedin.com/in/sayak-bose-7670113a1/)
 
 ---
 
